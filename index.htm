@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Práctico Nº 7</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Trabajo Práctico Nº 7</h1>
+        <h2>Carga de datos personales</h2>
+
+        <form id="formulario">
+            <label>Nombre:</label>
+            <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+            <label>Apellido:</label>
+            <input type="text" id="apellido" placeholder="Ingrese su apellido">
+
+            <label>DNI:</label>
+            <input type="text" id="dni" placeholder="Ingrese su DNI">
+
+            <label>Correo electrónico:</label>
+            <input type="email" id="correo" placeholder="Ingrese su correo">
+
+            <button type="submit">Agregar a la tabla</button>
+        </form>
+
+        <p id="mensaje"></p>
+
+        <h2>Datos cargados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>DNI</th>
+                    <th>Correo electrónico</th>
+                </tr>
+            </thead>
+            <tbody id="tablaDatos">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
